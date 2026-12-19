@@ -41,6 +41,16 @@
       "contains_invader": true,
       "local_path": "data/flash-screenshots/by-id/PA_1555/Screenshot_20260127-191454-crop.png",
       "title": "Screenshot_20260127-191454-crop.png"
+    },
+    {
+      "type": "invader-spotter-photo",
+      "url": "https://www.invader-spotter.art/photos/PA/PA_1555-octobre2026-2.jpg",
+      "preview_url": "https://www.invader-spotter.art/images/PA/PA_1555-octobre2026-2.jpg",
+      "caption": "photo janvier 2026 (Live FlashInvaders)",
+      "title": "PA_1555-octobre2026-2",
+      "role": "reference",
+      "contains_invader": true,
+      "local_path": "references/PA/PA_1555/images/PA_1555-octobre2026-2.jpg"
     }
   ]
 }
