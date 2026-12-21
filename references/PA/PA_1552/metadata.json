@@ -51,6 +51,16 @@
       "contains_invader": true,
       "local_path": "data/flash-screenshots/by-id/PA_1552/Screenshot_20250913-182105-crop.png",
       "title": "Screenshot_20250913-182105-crop.png"
+    },
+    {
+      "type": "invader-spotter-photo",
+      "url": "https://www.invader-spotter.art/photos/PA/PA_1552-decembre2026.jpg",
+      "preview_url": "https://www.invader-spotter.art/images/PA/PA_1552-decembre2026.jpg",
+      "caption": "photo décembre 2026 (@Vicente)",
+      "title": "PA_1552-decembre2026",
+      "role": "reference",
+      "contains_invader": true,
+      "local_path": "references/PA/PA_1552/images/PA_1552-decembre2026.jpg"
     }
   ]
 }
